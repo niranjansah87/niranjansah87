@@ -98,7 +98,7 @@ Supports online ordering, service management, customer workflows, and role-based
 
 **Stack:** `Next.js` `React` `Node.js` `Express.js` `MongoDB` `Tailwind CSS`
 
-🔗 [Live Project](https://sunlighttailors.com)
+🔗 [Live Project](https://sunlighttailors.niranjansah.com.np)
 
 ---
 
